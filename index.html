@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>ENCUESTA</title>
+        <link rel="icon" type="image/x-icon" href="./public/vendor/template/assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+
+        <link href="./public/vendor/bootstrap-5.0.2-dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="./public/vendor/template/css/styles.css" rel="stylesheet" />
+        <link href="./public/css/carousel.css" rel="stylesheet">
+        <link href="./public/css/styles.css" rel="stylesheet">
+    </head>
+    <body id="page-top">
+
+        
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">INICIO</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">Encuestas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Resultados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#signup">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <h1 class="mx-auto my-0 text-uppercase">ENCUESTA PARQUE TECNOLOGICO</h1>
+                        <h2 class="text-white-50 mx-auto mt-2 mb-5">Mejorando Para Que Tus Sueños Se Hagan Realidad</h2>
+                        <a class="btn btn-primary" href="#about">Comenzar</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+
+        <main>
+
+            
+            <form action="server.html" method="post">
+                <section class="signup-section" id="signup">
+                        
+
+                        
+                            <!-- formulario -->
+                        <div class="container px-4 px-lg-5 my-5">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                            <div class="card bg-dark text-white">
+                                <div class="card-body">
+                                <fieldset>
+                                <h4 class="card-title mb-3">Datos Personales</h4>
+
+                                <p class="text-muted small">Llene la encuesta por favor.</p>
+
+                                <form id="fanForm" class="needs-validation">
+                                    <!-- nombre completo  -->
+                                    <div class="mb-3">
+                                    <label for="fanName" class="form-label">Nombre completo</label>
+                                    <input type="text"
+                                            class="form-control"
+                                            id="fanName"
+                                            name="fanName"
+                                            placeholder="Ej. Marco Eduardo Hidalgo Díaz"
+                                            pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,60}$"
+                                            maxlength="60"
+                                            value="Mateo Alexander Venegas Sandoval"
+                                            required
+                                            aria-describedby="fanNameHelp">
+                                    <div id="fanNameHelp" class="form-text">Solo letras y espacios — Hasta 60 caracteres</div>
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa tu nombre (solo letras y espacios).
+                                    </div>
+                                    </div>
+                        
+
+                                    <!-- email -->
+                                    <div class="mb-3">
+                                    <label for="fanEmail" class="form-label">Correo electrónico</label>
+                                    <input type="email"
+                                            class="form-control"
+                                            id="fanEmail"
+                                            name="fanEmail"
+                                            placeholder="Ej. mavenegas@gmail.com"
+                                            maxlength="100"
+                                            value="matiusisi05@gmail.com"
+                                            required>
+                                    <div class="invalid-feedback">Introduce un correo válido.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="fanAge" class="form-label">Edad</label>
+                                        <input type="number"
+                                            class="form-control"
+                                            id="fanAge"
+                                            name="fanAge"
+                                            min="13"
+                                            max="120"
+                                            value="19"
+                                            required>
+                                        <div class="invalid-feedback">Introduce una edad válida (mín. 13).</div>
+                                    </div>
+
+                                    </fieldset>
+                                    <br>
+                                    <h4 class="card-title mb-3">Opinión General</h4>
+                                    <!-- password -->
+
+                                    <div class="mb-3">
+                                        <label for="satisf">
+                                            Nivel de Satisfacción:
+                                        </label>
+                                        <input type="range"
+                                                id="satisf"
+                                                name="satisf"
+                                                required
+                                        
+                                        >
+                                        
+                                    </div>
+                                    
+
+                                    <div class="mb-3">
+                                        <label for="fecha">
+                                            Fecha de la Visita:
+                                        </label>
+                                        <input type="date"
+                                                id="fecha"
+                                                name="fecha"
+                                                value="2025-10-21"
+                                                required
+                                        
+                                        >
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="hora">
+                                            Hora de Llegada:
+                                        </label>
+                                        <input type="time"
+                                                id="hora"
+                                                name="hora"
+                                                value="13:40"
+                                                required
+                                        
+                                        >
+                                    </div>
+
+                                    <h6 class="mx-auto my-0">Qué te gustó más?</h6><br>
+
+                                    <div class="mb-3 cente">
+                                    <input type="checkbox" class="form-check-input" id="naturaleza" checked>
+                                    <label class="form-check-label" for="naturaleza">Naturaleza</label>
+
+                                    <input type="checkbox" class="form-check-input" id="tecnologia" >
+                                    <label class="form-check-label" for="comida">Tecnologia</label>
+
+                                    <input type="checkbox" class="form-check-input" id="actividades" checked>
+                                    <label class="form-check-label" for="comida">Actividades</label>
+
+                                    <input type="checkbox" class="form-check-input" id="comida" >
+                                    <label class="form-check-label" for="comida">Comida</label>
+
+                                    </div>
+
+                                    <label for="">Recomendarias el parque?</label>
+
+                                    <label for="si">SI</label>
+                                    <input type="radio" name="recomienda" id="recomienda" value="si" checked>
+
+                                    <label for="no">NO</label>
+                                    <input type="radio" name="recomienda" id="recomienda" value="no">
+                                    <br>
+                                    <br>
+
+                                    <h4 class="card-title mb-3">Sugerencias</h4>
+
+                                    <div class="mb-3 mt-3">
+                                    <label for="fanMessage" class="form-label">Comentario</label>
+                                    <textarea id="fanMessage"
+                                                name="fanMessage"
+                                                class="form-control"
+                                                rows="4"
+                                                maxlength="200"
+                                                placeholder="Escribe tu opinion"
+                                                
+                                                required></textarea>
+                                    <div class="form-text">Máx. 200 caracteres.</div>
+                                    <div class="invalid-feedback">Deja tu comentario — no puede estar vacío.</div>
+                                    </div>
+
+                                    <h4 class="card-title mb-3">Seguridad</h4>
+
+                                    <div class="mb-3">
+                                    <label for="fanPassword" class="form-label">Cod. Seguridad</label>
+                                    <input type="number"
+                                            id="fanPassword"
+                                            name="fanPassword"
+                                            placeholder="6 digitos"
+                                            pattern="(0-9){6}"
+                                            
+                                            required
+                                            value="123456"
+                                            aria-describedby="passHelp">
+                                    <div id="passHelp" class="form-text">Debe tener 6 digitos</div>
+                                    <div class="invalid-feedback">Codigo no valido]</div>
+                                    </div>
+
+                                    <!-- botones -->
+                                    <div class="d-flex gap-2">
+                                    <button type="submit" class="btn btn-primary">Enviar</button>
+                                    <button type="reset" class="btn btn-outline-light">Limpiar</button>
+                                    </div>
+                                </form>
+
+                            
+                                <div id="fanSuccess" class="alert alert-success alert-dismissible fade mt-3" role="alert" style="display:none;">
+                                    ¡Gracias! 
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+                                </div>
+
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+            </form>            
+    </section>
+        </main>
+        <!-- Contact-->
+        <section class="contact-section bg-black ">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5">
+                    
+                    <div class="col-md-4 mb-3 mb-md-0">
+                        <div class="card py-4 h-100 ali">
+                            <div class="card-body text-center">
+                                <i class="fas fa-envelope text-primary mb-2"></i>
+                                <h4 class="text-uppercase m-0">Email</h4>
+                                <hr class="my-4 mx-auto" />
+                                <div class="small text-black-50"><a href="#!">matiusisi05@gmail.com</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+               
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Derechos Reservados &copy; 2025</div></footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="./public/vendor/template/js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+     
+        <script src="./public/vendor/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+        
+        <script src="./public/js/carousel.js"></script>
+    </body>
+</html>
